@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,50 +13,120 @@
   p { margin: 6px 0; color: #b7c0c9; }
   a { color: #7fd6a4; }
   .card { border: 1px solid #1f2a35; border-radius: 10px; padding: 16px; margin-top: 16px; background: #0c1218; }
+  nav { display: flex; gap: 12px; margin-bottom: 24px; }
+  nav a { text-decoration: none; font-weight: 600; padding: 8px 0; }
+  nav a[aria-current] { color: #e8edf2; border-bottom: 2px solid #e8edf2; }
+  .card h2 { margin-top: 0; }
+  section.lang + section.lang { margin-top: 48px; }
+  .one section.lang + section.lang { margin-top: 0; }
+  .one section.lang { display: none; }
+  .one section.lang.on { display: block; }
 </style>
 </head>
 <body>
 <main>
+<nav><a href="#en" lang="en">English</a><a href="#ko" lang="ko">한국어</a></nav>
+
+<section class="lang" id="en" lang="en">
   <h1>kickic1 apps</h1>
-  <p>개인 개발자가 만드는 앱 / Apps by an independent developer</p>
+  <p>Apps by an independent developer</p>
 
   <div class="card">
-    <h2>타이머 서킷링 · Circuit Ring</h2>
-    <p>운동 인터벌 타이머 / Workout interval timer</p>
-    <p><a href="https://kickic334-png.github.io/circuit-ring-privacy/">개인정보 처리방침 · Privacy Policy</a></p>
+    <h2>Circuit Ring: Interval Timer</h2>
+    <p>Workout interval timer</p>
+    <p><a href="https://kickic334-png.github.io/circuit-ring-privacy/">Privacy policy</a></p>
   </div>
 
   <div class="card">
-    <h2>Korean Word Game: Learn Hangul (전 Seoul Menu Map · 서울 맛집 지도)</h2>
-    <p>한식 메뉴판으로 배우는 한글 퀴즈 / A Korean word quiz game with Seoul street food</p>
-    <p><a href="https://kickic334-png.github.io/seoul-menu-map-privacy/">개인정보 처리방침 · Privacy Policy</a></p>
+    <h2>Korean Word Game: Learn Hangul</h2>
+    <p>Build Korean words and learn Hangul with street food</p>
+    <p><a href="https://kickic334-png.github.io/seoul-menu-map-privacy/">Privacy policy</a></p>
   </div>
 
   <div class="card">
-    <h2>한국어 크로스워드 · Daily Korean Crossword</h2>
-    <p>영어 힌트로 한국어 단어를 채우는 낱말 퍼즐 / English clues, Korean answers: a daily crossword</p>
-    <p><a href="https://kickic334-png.github.io/korean-crossword-privacy/">개인정보 처리방침 · Privacy Policy</a></p>
+    <h2>Daily Korean Crossword Puzzle</h2>
+    <p>English clues, Korean answers, a new mini every day</p>
+    <p><a href="https://kickic334-png.github.io/korean-crossword-privacy/">Privacy policy</a></p>
   </div>
 
   <div class="card">
-    <h2>4Cut Booth: Korean Style Cam (전 4Cut Camera · Kimchi Film)</h2>
-    <p>찍으면 필름처럼 현상되는 카메라와 네컷 사진 / A film camera and Korean four-cut photo strips</p>
-    <p><a href="https://kickic334-png.github.io/kimchi-film-privacy/">개인정보 처리방침 · Privacy Policy</a></p>
+    <h2>4Cut Booth: Korean Style Cam</h2>
+    <p>A film camera and Korean four-cut photo strips</p>
+    <p><a href="https://kickic334-png.github.io/kimchi-film-privacy/">Privacy policy</a></p>
   </div>
 
   <div class="card">
     <h2>Seoul, 2 AM: Phone Mysteries</h2>
-    <p>남의 휴대폰을 뒤져 사건을 푸는 추리 게임 / A detective game played on other people’s phones</p>
-    <p><a href="https://kickic334-png.github.io/phone-mystery-privacy/">개인정보 처리방침 · Privacy Policy</a> · <a href="https://kickic334-png.github.io/phone-mystery-privacy/#support">Support</a></p>
+    <p>A detective game played on other people’s phones</p>
+    <p><a href="https://kickic334-png.github.io/phone-mystery-privacy/">Privacy policy</a> · <a href="https://kickic334-png.github.io/phone-mystery-privacy/#support">Support</a></p>
   </div>
+
   <div class="card">
-    <h2>내꿈은 등산왕 · I'm the Hiking King</h2>
-    <p>꼬마 등산객이 진짜 시간으로 산을 오르는 게임 / Raise a little hiker who climbs in real time</p>
-    <p><a href="https://kickic334-png.github.io/hiking-king-privacy/">개인정보 처리방침 · Privacy Policy</a> · <a href="https://kickic334-png.github.io/hiking-king-privacy/#support">Support</a></p>
+    <h2>I'm the Hiking King</h2>
+    <p>Raise a little hiker who climbs in real time</p>
+    <p><a href="https://kickic334-png.github.io/hiking-king-privacy/#en">Privacy policy</a> · <a href="https://kickic334-png.github.io/hiking-king-privacy/#support">Support</a></p>
   </div>
-  <h2>문의 · Support</h2>
-  <p>앱 사용 중 문제나 의견은 메일로 보내 주세요.<br>For questions or feedback, please email:</p>
+
+  <h2>Support</h2>
+  <p>Questions or feedback? Please email us.</p>
   <p><a href="mailto:kickic334@gmail.com">kickic334@gmail.com</a></p>
+</section>
+
+<section class="lang" id="ko" lang="ko">
+  <h1>kickic1 앱</h1>
+  <p>개인 개발자가 만드는 앱</p>
+
+  <div class="card">
+    <h2>서킷링 - 인터벌 운동 타이머</h2>
+    <p>운동 인터벌 타이머</p>
+    <p><a href="https://kickic334-png.github.io/circuit-ring-privacy/#ko">개인정보 처리방침</a></p>
+  </div>
+
+  <div class="card">
+    <h2>Korean Word Game: Learn Hangul</h2>
+    <p>한식 메뉴로 한글과 한국어 단어를 배우는 게임</p>
+    <p><a href="https://kickic334-png.github.io/seoul-menu-map-privacy/#ko">개인정보 처리방침</a></p>
+  </div>
+
+  <div class="card">
+    <h2>Daily Korean Crossword Puzzle</h2>
+    <p>영어 힌트로 한국어 단어를 채우는 낱말 퍼즐</p>
+    <p><a href="https://kickic334-png.github.io/korean-crossword-privacy/#ko">개인정보 처리방침</a></p>
+  </div>
+
+  <div class="card">
+    <h2>4Cut Booth - 네컷사진 필름카메라</h2>
+    <p>찍으면 필름처럼 현상되는 카메라와 네컷 사진</p>
+    <p><a href="https://kickic334-png.github.io/kimchi-film-privacy/#ko">개인정보 처리방침</a></p>
+  </div>
+
+  <div class="card">
+    <h2>Seoul, 2 AM: Phone Mysteries</h2>
+    <p>남의 휴대폰을 뒤져 사건을 푸는 추리 게임</p>
+    <p><a href="https://kickic334-png.github.io/phone-mystery-privacy/#ko">개인정보 처리방침</a> · <a href="https://kickic334-png.github.io/phone-mystery-privacy/#support">문의</a></p>
+  </div>
+
+  <div class="card">
+    <h2>내꿈은 등산왕</h2>
+    <p>꼬마 등산객이 진짜 시간으로 산을 오르는 게임</p>
+    <p><a href="https://kickic334-png.github.io/hiking-king-privacy/#ko">개인정보 처리방침</a> · <a href="https://kickic334-png.github.io/hiking-king-privacy/#support">문의</a></p>
+  </div>
+
+  <h2>문의</h2>
+  <p>앱을 쓰다가 문제나 의견이 있으면 메일로 보내 주세요.</p>
+  <p><a href="mailto:kickic334@gmail.com">kickic334@gmail.com</a></p>
+</section>
 </main>
+<script>
+// One part at a time: English first; Korean (#ko) and Support (#support) after a tap or from a link. Without scripts all are shown.
+const show = () => {
+  const parts = [...document.querySelectorAll('section.lang')], id = (parts.find((x) => '#' + x.id === location.hash) || { id: 'en' }).id;
+  document.body.classList.add('one'); document.documentElement.lang = id === 'ko' ? 'ko' : 'en';
+  parts.forEach((x) => x.classList.toggle('on', x.id === id));
+  document.querySelectorAll('nav a').forEach((a) => a.hash === '#' + id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+  scrollTo(0, 0);
+};
+addEventListener('hashchange', show); show();
+</script>
 </body>
 </html>
